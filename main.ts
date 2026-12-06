@@ -3,9 +3,11 @@
 // (one line, at most 280 characters, plain UTF-8 text).
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// V1: the hallucination twist — the AI invents the setup, then admits it.
+// REVISED — sharper AI specificity: "large language model" names the thing
+// being joked about instead of the generic "chatbot", and "with total
+// confidence" sells the hallucination premise harder.
 const JOKE =
-  "I asked the AI to tell me a joke, and it confidently replied, 'A priest, a rabbi, and a chatbot walk into a bar — the priest and the rabbi are hallucinations, but the bar tab is real.'";
+  "I asked the AI for a joke, and it replied with total confidence: 'A priest, a rabbi, and a large language model walk into a bar — the priest and the rabbi are hallucinations, but the bar tab is real.'";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", JOKE, "utf8");
